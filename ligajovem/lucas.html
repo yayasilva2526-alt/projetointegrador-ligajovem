@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="shortcut icon" href="img/pc.png" type="image/x-icon">
+
+<title>Lucas Andrade - Aluno</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body { font-family: Arial; background:#f5f7fb; }
+
+.navbar { background-color: #0351c7; }
+
+/* HERO */
+.hero {
+    height: 35vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1519389950473-47ba0277781c') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+/* PERFIL */
+.profile-card {
+    margin-top: -80px;
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    animation: fadeIn 1s ease;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #0351c7;
+    transition: 0.3s;
+}
+
+.profile-img:hover {
+    transform: scale(1.05);
+}
+
+/* SEÇÕES */
+.section {
+    margin-top: 50px;
+}
+
+/* PROJETOS */
+.project-card {
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.project-card img {
+    height: 280px;
+    object-fit: cover;
+}
+
+/* PROGRESSO */
+.progress {
+    height: 20px;
+    border-radius: 20px;
+}
+
+/* BOTÃO */
+.btn-custom {
+    background-color: #0351c7;
+    color: white;
+}
+
+/* ANIMAÇÃO */
+@keyframes fadeIn {
+    from {opacity:0; transform: translateY(20px);}
+    to {opacity:1; transform: translateY(0);}
+}
+
+footer {
+    background: #0452c7;
+    color: white;
+    padding: 20px;
+    margin-top: 50px;
+    text-align: center;
+}
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark">
+<div class="container">
+<a class="navbar-brand" href="index.html">Firjan SENAI Niterói</a>
+<a href="aluno.html" style="color:white; text-decoration:none;">Voltar</a>
+</div>
+</nav>
+
+<section class="hero">
+<div>
+<h1>Perfil do Aluno</h1>
+<p>Conheça a evolução e projetos</p>
+</div>
+</section>
+
+<div class="container">
+
+<!-- PERFIL -->
+<div class="profile-card text-center">
+<img src="https://i.pinimg.com/736x/5e/77/b8/5e77b8fbb66c42a369b845388f92c9fa.jpg" class="profile-img">
+
+<h2 class="mt-3">Lucas Andrade</h2>
+<p class="text-muted">Desenvolvimento Web</p>
+
+<p>
+Lucas vem se destacando pela criatividade e evolução técnica, aplicando na prática os conhecimentos adquiridos no curso em projetos reais.
+</p>
+
+<!-- PROGRESSO -->
+<div class="mt-4">
+<p>Progresso no curso</p>
+<div class="progress">
+<div class="progress-bar bg-primary" style="width: 75%;">75%</div>
+</div>
+</div>
+
+</div>
+
+<!-- PROJETOS -->
+<div class="section">
+<h3>Projetos</h3>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="project-card">
+<img src="img/rede.jpg">
+<div class="p-3">
+<h6>Identidade Visual</h6>
+<p>Criação de marca para lanchonete.</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="project-card">
+<img src="img/sitecss.jpg">
+<div class="p-3">
+<h6>Site Responsivo</h6>
+<p>Desenvolvimento com HTML e CSS.</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="project-card">
+<img src="img/bannerlanchonete.jpg">
+<div class="p-3">
+<h6>Design Gráfico</h6>
+<p>Banners para redes sociais.</p>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- HABILIDADES -->
+<div class="section">
+<h3>Em aprendizado</h3>
+
+<span class="badge bg-primary">HTML</span>
+<span class="badge bg-primary">CSS</span>
+<span class="badge bg-primary">Bootstrap</span>
+<span class="badge bg-primary">Design</span>
+<span class="badge bg-primary">Criatividade</span>
+
+</div>
+
+<!-- CONTATO -->
+<div class="section text-center">
+<h3>Contato</h3>
+<p>Entre em contato para oportunidades ou parcerias</p>
+
+<a href="#" class="btn btn-custom">Entrar em contato</a>
+</div>
+
+</div>
+
+<footer>
+<p>© Firjan SENAI Niterói</p>
+</footer>
+
+<body></body>
+    <!-- Acessibilidade -->
+<script>
+    (function(d){
+    var s = d.createElement("script");
+    s.setAttribute("data-account", "YOUR_ACCOUNT_ID");
+    s.setAttribute("src", "https://cdn.userway.org/widget.js");
+    (d.body || d.head).appendChild(s);
+    })(document)
+    </script>
+    
+    <!-- VLibras -->
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+          <div class="vw-plugin-top-wrapper"></div>
+        </div>
+      </div>
+    
+      <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+      <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+      </script>
+
+</body>
+
+</body>
+</html>

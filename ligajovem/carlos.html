@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="shortcut icon" href="img/pc.png" type="image/x-icon">
+
+<title>Carlos Eduardo - Aluno</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body { font-family: Arial; background:#f5f7fb; }
+.navbar { background:#0351c7; }
+
+.hero {
+height:35vh;
+background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+url('https://images.unsplash.com/photo-1519389950473-47ba0277781c') center/cover;
+display:flex; align-items:center; justify-content:center; color:white;
+}
+
+.profile-card {
+margin-top:-80px; background:white; padding:30px;
+border-radius:15px; box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.profile-img {
+width:150px; height:150px; border-radius:50%;
+object-fit:cover; border:5px solid #0351c7;
+}
+
+.section { margin-top:50px; }
+
+.project-card {
+border-radius:10px; overflow:hidden;
+transition:0.3s;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.project-card:hover { transform: translateY(-5px); }
+
+.project-card img { height:280px; object-fit:cover; }
+
+.progress { height:20px; border-radius:20px; }
+
+footer { background:#0452c7; color:white; text-align:center; padding:20px; margin-top:50px; }
+</style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark">
+<div class="container">
+<a class="navbar-brand" href="index.html">Firjan SENAI</a>
+<a href="aluno.html" style="color:white; text-decoration:none;">Voltar</a>
+</div>
+</nav>
+
+<section class="hero"><h1>Perfil do Aluno</h1></section>
+
+<div class="container">
+
+<div class="profile-card text-center">
+<img src="https://th.bing.com/th/id/R.4b9fc9e867a3862f0ae90d2a64cc9a93?rik=nz6%2fJHT%2fQtRCDg&riu=http%3a%2f%2fcanalrh.com.br%2fwp-content%2fuploads%2f2023%2f12%2fcapa-e1701916511269.jpg&ehk=hSyS3wffNLL%2bC2pHqi4EouQsyzTB7gvrCb5e64g17HQ%3d&risl=&pid=ImgRaw&r=0" class="profile-img">
+
+<h2 class="mt-3">Carlos Eduardo</h2>
+<p class="text-muted">Desenvolvimento Web</p>
+
+<p>Carlos é focado em desenvolvimento front-end, criando sites rápidos, responsivos e bem estruturados.</p>
+
+<div class="mt-3">
+<p>Progresso</p>
+<div class="progress">
+<div class="progress-bar bg-primary" style="width:82%">82%</div>
+</div>
+</div>
+</div>
+
+<div class="section">
+<h3>Projetos</h3>
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="project-card">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+<div class="p-3"><h6>Site Institucional</h6><p>Desenvolvimento completo.</p></div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="project-card">
+<img src="https://images.unsplash.com/photo-1581276879432-15e50529f34b">
+<div class="p-3"><h6>Dashboard</h6><p>Interface administrativa.</p></div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="project-card">
+<img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c">
+<div class="p-3"><h6>Projeto Web</h6><p>Aplicação prática.</p></div>
+</div>
+</div>
+
+</div>
+
+<!-- HABILIDADES -->
+<div class="section">
+<h3>Em aprendizado</h3>
+
+<span class="badge bg-primary">HTML</span>
+<span class="badge bg-primary">CSS</span>
+<span class="badge bg-primary">Bootstrap</span>
+<span class="badge bg-primary">Design</span>
+<span class="badge bg-primary">Criatividade</span>
+
+</div>
+
+</div>
+</div>
+
+</div>
+
+<footer>© Firjan SENAI</footer>
+
+<body>
+    <!-- Acessibilidade -->
+<script>
+    (function(d){
+    var s = d.createElement("script");
+    s.setAttribute("data-account", "YOUR_ACCOUNT_ID");
+    s.setAttribute("src", "https://cdn.userway.org/widget.js");
+    (d.body || d.head).appendChild(s);
+    })(document)
+    </script>
+    
+    <!-- VLibras -->
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+          <div class="vw-plugin-top-wrapper"></div>
+        </div>
+      </div>
+    
+      <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+      <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+      </script>
+
+</body>
+
+</body>
+</html>

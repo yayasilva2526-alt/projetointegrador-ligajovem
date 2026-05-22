@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="shortcut icon" href="img/pc.png" type="image/x-icon">
+
+<title>Lucas Martins - Veterano</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body { font-family: Arial; background:#f5f7fb; }
+.navbar { background-color: #0351c7; }
+
+.hero {
+height: 35vh;
+background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+url('https://images.unsplash.com/photo-1519389950473-47ba0277781c') center/cover;
+display: flex; align-items: center; justify-content: center;
+text-align: center; color: white;
+}
+
+.profile-card {
+margin-top: -80px; background: white; border-radius: 15px;
+padding: 30px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.profile-img {
+width:150px; height:150px; object-fit:cover;
+border-radius:50%; border:5px solid #0351c7;
+}
+
+.section { margin-top:50px; }
+
+.project-card {
+border-radius:10px; overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.project-card img { height:280px; object-fit:cover; }
+
+footer {
+background:#0452c7; color:white;
+padding:20px; margin-top:50px; text-align:center;
+
+/* ISSO AQUI resolve */
+width: 100vw;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark">
+<div class="container">
+<a class="navbar-brand" href="index.html">Firjan SENAI Niterói</a>
+<a href="veterano.html" style="color:white; text-decoration:none;">Voltar</a>
+</div>
+</nav>
+
+<section class="hero">
+<h1>Perfil do Veterano</h1>
+</section>
+
+<div class="container">
+
+<div class="profile-card text-center">
+<img src="https://media.istockphoto.com/id/1311424573/photo/black-businessman-working-on-laptop-wearing-earbuds-sitting-in-office.jpg?s=612x612&w=0&k=20&c=5xY5U4mcbhEp6T1qpD5rY-Vd6A8B4BSH-t8r2hUh1Uo=" class="profile-img">
+
+<h2 class="mt-3">Lucas Martins</h2>
+<p class="text-muted">Analista de Sistemas</p>
+
+<p>Atua em empresa de grande porte desenvolvendo soluções tecnológicas e otimizando sistemas internos.</p>
+
+<div class="mt-4">
+<p>Evolução profissional</p>
+<div class="progress">
+<div class="progress-bar bg-primary" style="width: 90%;">90%</div>
+</div>
+</div>
+</div>
+
+<div class="section">
+<h3>Projetos</h3>
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="project-card">
+<img src="img/lucas1.jpg">
+<div class="p-3"><h6>Sistema Web</h6><p>Desenvolvimento de plataformas digitais.</p></div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="project-card">
+<img src="img/lucas2.jpg">
+<div class="p-3"><h6>Automação</h6><p>Otimização de processos empresariais.</p></div>
+</div>
+</div>
+
+<div class="col-md-4">
+    <div class="project-card">
+    <img src="img/lucas3.jpg">
+    <div class="p-3"><h6>Banco de Dados</h6><p>Estruturação e gerenciamento de dados.</p></div>
+    </div>
+</div>
+
+</div>
+
+</div>
+
+<!-- HABILIDADES -->
+<div class="section">
+  <h3>Habilidades</h3>
+  
+  <span class="badge bg-primary">HTML</span>
+  <span class="badge bg-primary">CSS</span>
+  <span class="badge bg-primary">Bootstrap</span>
+  <span class="badge bg-primary">Design</span>
+  <span class="badge bg-primary">Criatividade</span>
+  
+  </div>
+
+<footer>
+<p>©️ Firjan SENAI Niterói</p>
+</footer>
+
+<!-- ACESSIBILIDADE -->
+<script>
+  (function(d){
+  var s = d.createElement("script");
+  s.setAttribute("data-account", "YOUR_ACCOUNT_ID");
+  s.setAttribute("src", "https://cdn.userway.org/widget.js");
+  (d.body || d.head).appendChild(s);
+  })(document)
+  </script>
+  
+  <!-- VLIBRAS -->
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+  new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+
+<!-- Botão de chat -->
+<div onclick="abrirChat()" style="
+position: fixed;
+bottom: 20px;
+right: 20px;
+background: #0351c7;;
+color: white;
+width: 60px;
+height: 60px;
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 24px;
+cursor: pointer;
+box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+z-index: 1000;
+">
+💬
+</div>
+
+<!-- Caixa do chat -->
+<div id="chatBox" style="
+display: none;
+position: fixed;
+bottom: 90px;
+right: 20px;
+width: 300px;
+height: 400px;
+background: white;
+border-radius: 10px;
+box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+padding: 10px;
+z-index: 1000;
+">
+
+  <div style="font-weight: bold; margin-bottom: 10px;">
+    Chat com Veteranos 
+  </div>
+
+  <div id="chatMensagens" style="
+  height: 300px;
+  overflow-y: auto;
+  font-size: 14px;
+  "></div>
+
+  <input id="inputChat" placeholder="Digite sua dúvida..." style="width: 70%;">
+  <button onclick="enviarMsg()">Enviar</button>
+
+</div>
+
+<script>
+function abrirChat() {
+  var chat = document.getElementById("chatBox");
+  chat.style.display = chat.style.display === "none" ? "block" : "none";
+}
+
+function enviarMsg() {
+  var input = document.getElementById("inputChat");
+  var msg = input.value;
+
+  var chat = document.getElementById("chatMensagens");
+
+  chat.innerHTML += "<p><b>Você:</b> " + msg + "</p>";
+
+  // RESPOSTA SIMPLES (simulação)
+  var resposta = "Sou um veterano : essa é uma ótima pergunta sobre web design! Tente focar em HTML, CSS e prática.";
+
+  chat.innerHTML += "<p><b>Veterano:</b> " + resposta + "</p>";
+
+  input.value = "";
+}
+</script>
+
+
+</body>
+</html>
